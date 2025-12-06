@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Netflix Data</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="header">📄 About Netflix Data</div>
+
+    <div class="nav">
+        <a href="/">Home</a>
+        <a href="/recommend">Movie Recommendation</a>
+        <a href="/suggestion">Suggestions</a>
+    </div>
+
+    <div class="container">
+        <h2 style="text-align:center;">Dataset Summary</h2>
+        <p>This project uses the <strong>Netflix Titles dataset</strong> that includes a list of movies and TV shows available on Netflix, along with metadata like:</p>
+
+        <ul style="margin: 20px 0;">
+            <li>🎬 Title</li>
+            <li>📅 Release Year</li>
+            <li>📖 Description</li>
+            <li>🌍 Country of Production</li>
+            <li>🎭 Genre & Type (Movie or TV Show)</li>
+            <li>🎤 Cast & Directors</li>
+            <li>📆 Date Added to Netflix</li>
+        </ul>
+
+        <p>You can explore the data and get content-based movie recommendations by clicking the links above.</p>
+    </div>
+</body>
+</html>

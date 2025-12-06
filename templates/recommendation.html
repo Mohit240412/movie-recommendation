@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Recommendation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="header">🎥 Movie Recommendation</div>
+
+  <div class="nav">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/suggestion">Suggestions</a>
+  </div>
+
+  <div class="container">
+    <form method="post">
+      <input type="text" name="movie_name" placeholder="Enter a movie title" required>
+      <button type="submit">Recommend</button>
+    </form>
+
+    {% for movie in results %}
+    <div class="movie-item">
+      <div class="movie-title">{{ movie.title }}</div>
+      <div class="movie-desc">{{ movie.description }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</body>
+</html>

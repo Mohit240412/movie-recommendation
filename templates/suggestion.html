@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Movie Suggestions</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="header">🎲 Random Movie Suggestions</div>
+
+    <div class="nav">
+        <a href="/">Home</a>
+        <a href="/recommend">Movie Recommendation</a>
+        <a href="/about">About</a>
+    </div>
+
+    <div class="container">
+        {% if suggestions %}
+            {% for movie in suggestions %}
+            <div class="movie-item">
+                <div class="movie-title">{{ movie.title }}</div>
+                <div class="movie-desc">{{ movie.description }}</div>
+            </div>
+            {% endfor %}
+        {% else %}
+            <p>No suggestions available at the moment.</p>
+        {% endif %}
+    </div>
+</body>
+</html>
